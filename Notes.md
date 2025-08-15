@@ -1,3 +1,9 @@
 Capture some useful notes here before documenting more fully.
 
 [Tesla BLE protocol specification](https://github.com/teslamotors/vehicle-command/blob/main/pkg/protocol/protocol.md)
+
+.proto files here: [proto files](https://github.com/teslamotors/vehicle-command/tree/main/pkg/protocol/protobuf)
+
+To rebuild proto files in Windows with Git Bash:
+* Ensure protoc.exe is in path
+* Then command is: `nanopb_generator *.proto --output-dir=out/` assuming proto files are in current directory
