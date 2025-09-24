@@ -1,3 +1,5 @@
+## Charge port open without Bluetooth ##
+
 Tip from @nagyrobi:
 For those who want a quick way to just open the charge port and nothing else, without requiring an active Bluetooth connection, can use this:
 
