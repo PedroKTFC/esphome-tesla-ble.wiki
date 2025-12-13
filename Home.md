@@ -1,1 +1,1 @@
-Welcome to the esphome-tesla-ble wiki! Here you can find pages with further detail on building and troubleshooting your Tesla BLE ESP32 device.
+Welcome to the esphome-tesla-ble wiki! Here you can find pages with further detail on building and troubleshooting your Tesla BLE ESP32 device. If you can't see the pages of this wiki, click on the `Pages` link which also has a number next to it.
