@@ -126,4 +126,40 @@ button:
     name: "Reboot Device"
     id: reboot_device
   ```
+#### Seeed Xiao ESP32-S3
+
+This is a basic esp32s3 variant with the Boot button on GPIO0 and Status LED on GPI021
+The boot button is tiny and hard to press, not really practical to use regularly.
+
+The only important/changed code is shown below:
+```
+substitutions:
+  board: esp32-s3-devkitc-1
+  variant: esp32s3
+  flash_size: 8MB
+
+# Board specific entities
+# LED connected between IO21 and 3V3 with current limit resistor (inverted=true)
+light:
+  - platform: status_led
+    name: "Status LED"
+    entity_category: diagnostic
+    pin:
+      number: GPIO21
+      inverted: true
+
+# G0=Button (Boot mode)
+# 10K hardware pullup on PCB, not needed in config
+binary_sensor:
+  - platform: gpio
+    name: Button
+    entity_category: diagnostic
+    pin:
+      number: GPIO0
+      inverted: true
+      mode:
+        input: true
+    filters:
+      - delayed_off: 10ms
+```
 If you have limited experience with flashing ESP32 devices and want to get more familiar, check Lazy Tech Geek's video https://www.youtube.com/watch?v=XMpNJgozF-c
