@@ -56,7 +56,7 @@ If you want to use a [ESP32 C3 Super Mini](https://www.espboards.dev/esp32/esp32
   ```
 Add the following under wifi:
   ```
-  output_power: 10.5dB # Required by some C3 boards with self-interference
+  output_power: 8.5dB # Required by some C3 boards with self-interference
   # Enhanced reconnect behavior
   reboot_timeout: 15min  # Reboot if no connection after 15 minutes
   power_save_mode: none  # Better reliability over power saving
