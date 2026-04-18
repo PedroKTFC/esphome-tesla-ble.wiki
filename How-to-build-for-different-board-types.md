@@ -2,15 +2,15 @@
 
 ### Recommended approach
 
-For an example ESPHome dashboard, see [`tesla-ble-example.yml`](https://github.com/PedroKTFC/esphome-tesla-ble/blob/newteslalib/tesla-ble.example.yml). Please always start from this. I strongly recommend building this using the ESPHome Device Builder add-on in Home Assistant as this makes building and re-building (eg for updates) much easier.
+For an example ESPHome dashboard, see [`tesla-ble.example.yml`](https://github.com/PedroKTFC/esphome-tesla-ble/blob/newteslalib/tesla-ble.example.yml). Please always start from this. I strongly recommend building this using the ESPHome Device Builder add-on in Home Assistant as this makes building and re-building (eg for updates) much easier.
 
 ### Board types
 
-Various board types have been shown to work with this project. Always start from [`tesla-ble-example.yml`](https://github.com/PedroKTFC/esphome-tesla-ble/blob/newteslalib/tesla-ble.example.yml). Some boards require additional/changed yaml as explained below.
+Various board types have been shown to work with this project. Always start from [`tesla-ble.example.yml`](https://github.com/PedroKTFC/esphome-tesla-ble/blob/newteslalib/tesla-ble.example.yml). Some boards require additional/changed yaml as explained below.
 
 #### Standard ESP32 device
 
-The [`tesla-ble-example.yml`](https://github.com/PedroKTFC/esphome-tesla-ble/blob/newteslalib/tesla-ble.example.yml) file is setup to be used with a standard ESP32 device.
+The [`tesla-ble.example.yml`](https://github.com/PedroKTFC/esphome-tesla-ble/blob/newteslalib/tesla-ble.example.yml) file is setup to be used with a standard ESP32 device.
 
 #### M5Stack Nano C6
 
