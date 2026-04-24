@@ -21,8 +21,9 @@ If you want to use a [M5Stack Nano C6](https://docs.m5stack.com/en/core/M5NanoC6
   ```
   with
   ```
-  board: esp32-c6-devkitm-1
-  variant: esp32c6
+  board: "esp32-c6-devkitm-1"
+  variant: "esp32c6"
+  flash_size: "8MB"
   ```
 Optionally, by adding the code below, a RBG LED can be installed which can can be used in your automations (e.g. to visually represent the loading status):
   ```
