@@ -29,7 +29,7 @@ Optionally, by adding the code below, a RBG LED can be installed which can can b
   ```
   light:
     - platform: esp32_rmt_led_strip
-      rgb_order: GRB
+      channel_colors: GRB
       pin: GPIO20
       num_leds: 4
       chipset: ws2812
